@@ -11,9 +11,10 @@
 | `apps/gulu/` | 咕噜账本：同上 |
 | `apps/pelican/` | 鹈鹕壁纸（Mac）：同上 |
 | `games/artofwar/` | 战争艺术：同上 |
+| `games/salvo/` | 齐射大轰炸（iPhone/iPad 像素画益智闯关）：同上 |
 | `assets/` | 样式 `site.css`、交互动效 `site.js`、字体与图片 |
 
-提交 App Store 时可填写的地址（战争艺术把路径里的 `apps` 换成 `games`）：
+提交 App Store 时可填写的地址（战争艺术、齐射大轰炸把路径里的 `apps` 换成 `games`）：
 
 - 隐私政策：`https://guluclub.com/apps/<产品>/privacy.html`
 - 用户协议（自定义 EULA）：`https://guluclub.com/apps/<产品>/terms.html`
