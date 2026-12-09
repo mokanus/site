@@ -119,4 +119,30 @@
       rain.appendChild(c);
     }
   });
+
+  // 宣言逐字点亮：随滚动从灰变黑
+  $$('[data-light]').forEach(el => {
+    const text = el.textContent;
+    el.setAttribute('aria-label', text);
+    el.textContent = '';
+    const chars = [...text].map(c => {
+      const s = document.createElement('span');
+      s.className = 'ch';
+      s.setAttribute('aria-hidden', 'true');
+      s.textContent = c;
+      el.appendChild(s);
+      return s;
+    });
+    if (reduce) { chars.forEach(c => c.classList.add('lit')); return; }
+    let raf = 0;
+    const tick = () => {
+      raf = 0;
+      const r = el.getBoundingClientRect();
+      const p = Math.min(1, Math.max(0, (innerHeight * .85 - r.top) / (r.height + innerHeight * .35)));
+      const n = Math.round(p * chars.length);
+      chars.forEach((c, i) => c.classList.toggle('lit', i < n));
+    };
+    addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+    tick();
+  });
 })();
