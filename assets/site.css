@@ -111,7 +111,7 @@ h1,h2,h3{text-wrap:balance}
 
 /* ================= 首页 ================= */
 .home-hero{position:relative;padding:150px 0 0;text-align:center;overflow:hidden}
-.home-hero .kicker{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--ink-2);padding:6px 16px 6px 6px;border-radius:999px;background:var(--card)}
+.home-hero .kicker{text-decoration:none;display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--ink-2);padding:6px 16px 6px 6px;border-radius:999px;background:var(--card)}
 .home-hero .kicker b{font:800 12px/1 var(--num);letter-spacing:.08em;background:var(--ink);color:#fff;padding:7px 10px;border-radius:999px}
 .home-hero h1{font-family:var(--display);font-weight:800;font-size:clamp(64px,11.5vw,176px);line-height:.92;letter-spacing:-.055em;margin:30px auto 0;max-width:12ch}
 .home-hero h1 .line{display:block;overflow:hidden;padding:.04em .06em .08em}
