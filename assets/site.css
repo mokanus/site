@@ -355,6 +355,11 @@ main{overflow-x:clip}
 @keyframes blink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}
 @keyframes island{0%,100%{padding-inline:10px 18px}50%{padding-inline:16px 28px}}
 
+/* ---------- 齐射大轰炸 ---------- */
+.t-salvo{--disc:var(--coral)}
+.show-salvo{background-color:#F6D5C0}
+.show-salvo .ring{--c:var(--coral)}
+
 /* ---------- 战争艺术：黑卡纸 + 原有青色 HUD ---------- */
 .dark{--bg:#17191B;--bg-2:#202427;--surface:#1F2326;--paper:#1F2326;--paper-2:#262B2E;--paper-3:#2C3236;--line:rgba(95,224,207,.18);--ink:#ECF2F1;--ink-2:#A9BBC1;--ink-3:#7F949B;--felt:#2B7E7A;--kraft:#17191B;--kraft-d:#0F1112;background:var(--bg) var(--grain);background-blend-mode:soft-light;color:var(--ink)}
 .dark .eyebrow{color:var(--teal)}
