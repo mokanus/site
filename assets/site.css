@@ -596,3 +596,8 @@ td{color:var(--ink-2)}
 }
 [hidden]{display:none!important}
 .p-hero .wrap > *,.split > *,.work > *{min-width:0}
+.plats .feature{display:flex;flex-direction:column}
+.plats .feature p{flex:1}
+.plats .btn{margin-top:22px;align-self:flex-start}
+.plat-note{margin:24px 0 0;color:var(--ink-2);font-size:14px}
+.plats .btn[aria-disabled=true]{background:#fff;color:var(--ink-2)}
