@@ -120,6 +120,38 @@
     }
   });
 
+
+  // 首页首屏：光晕跟随鼠标；离开视口时暂停截图墙动画
+  const hero = document.querySelector('[data-spot]');
+  if (hero) {
+    if (!reduce && matchMedia('(pointer: fine)').matches) {
+      let raf = 0, ex = 0, ey = 0;
+      hero.addEventListener('pointermove', e => {
+        ex = e.clientX; ey = e.clientY;
+        if (raf) return;
+        raf = requestAnimationFrame(() => {
+          raf = 0;
+          const r = hero.getBoundingClientRect();
+          hero.style.setProperty('--mx', ((ex - r.left) / r.width * 100).toFixed(1) + '%');
+          hero.style.setProperty('--my', ((ey - r.top) / r.height * 100).toFixed(1) + '%');
+        });
+      });
+    }
+    const wall = hero.querySelector('.wall');
+    if (wall && 'IntersectionObserver' in window) {
+      new IntersectionObserver(([e]) => wall.classList.toggle('paused', !e.isIntersecting)).observe(hero);
+    }
+  }
+
+  // 作品卡：鼠标处亮起产品色
+  if (!reduce && matchMedia('(pointer: fine)').matches) {
+    $$('.card').forEach(card => card.addEventListener('pointermove', e => {
+      const r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    }));
+  }
+
   // 宣言逐字点亮：随滚动从灰变黑
   $$('[data-light]').forEach(el => {
     const text = el.textContent;
