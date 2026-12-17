@@ -452,3 +452,11 @@ td{color:var(--ink-2)}
 .plats .btn{margin-top:22px;align-self:flex-start}
 .plat-note{margin:24px 0 0;color:var(--ink-2);font-size:14px}
 .plats .btn[aria-disabled=true]{background:#fff;color:var(--ink-2)}
+/* 平台图标（TapTap、233 乐园、微信）：官方方形图标，用圆角裁切 */
+.feature img.plat-ico{padding:0;object-fit:cover;border-radius:22%;box-shadow:0 6px 16px -8px rgba(0,0,0,.35)}
+.btn .plat-mini{width:22px;height:22px;border-radius:22%;margin-left:-6px}
+.plat-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.plat-row a,.plat-row .soon{display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 5px;border-radius:999px;background:rgba(13,13,13,.06);font-size:14px;font-weight:600;text-decoration:none;color:var(--ink-2);transition:background .2s,transform .3s var(--spring)}
+.plat-row a:hover{background:rgba(13,13,13,.1);transform:translateY(-2px);color:var(--ink)}
+.plat-row .soon{opacity:.6}
+.plat-row img{width:26px;height:26px;border-radius:22%}

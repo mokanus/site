@@ -135,3 +135,7 @@ body.home{--bg:#0A0A0C;--ink:#F4F2EC;--ink-2:rgba(244,242,236,.62);--ink-3:rgba(
   .wall .strip,.wall .plane,.hero h1 .line>span,.kicker,.hero .sub,.scroll-cue,.scroll-cue span{animation:none}
 }
 .wall.paused .strip{animation-play-state:paused}
+.kicker img{width:20px;height:20px;border-radius:22%;margin-right:-4px}
+.kicker img+img{margin-left:0}
+.card .plats{position:absolute;left:28px;bottom:26px;z-index:2;display:flex;gap:6px;padding:6px;border-radius:14px;background:rgba(10,10,12,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px var(--line)}
+.card .plats img{width:28px;height:28px;border-radius:22%}
