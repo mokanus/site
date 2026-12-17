@@ -261,6 +261,8 @@ h1,h2,h3{text-wrap:balance}
 .t-handheld{--disc:var(--c-handheld);--tint:var(--c-handheld)}
 
 /* ---------- 记一忘三二 / 齐射大轰炸 ---------- */
+.t-amble{--disc:#E4FF8A;--tint:#E4FF8A}
+.t-amble .p-hero .icon{border-radius:24%}
 .t-keepone{--disc:var(--c-keepone);--tint:var(--c-keepone)}
 .t-salvo{--disc:var(--c-salvo);--tint:var(--c-salvo)}
 
