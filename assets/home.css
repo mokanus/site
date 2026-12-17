@@ -83,16 +83,8 @@ body.home{--bg:#0A0A0C;--ink:#F4F2EC;--ink-2:rgba(244,242,236,.62);--ink-3:rgba(
 .card.c-war .meta,.card.c-war .tag{z-index:2}
 .card.c-war:hover .bg{transform:scale(1.06);opacity:.75}
 
-/* ---------- 宣言 ---------- */
-.about{padding:200px 0 160px;text-align:center}
-.manifesto > span{display:block}
-.manifesto{font-family:var(--display);font-weight:800;font-size:clamp(56px,8.4vw,132px);line-height:1.02;letter-spacing:-.05em;margin:0}
-.manifesto .ch{color:rgba(255,255,255,.12);transition:color .4s}
-.manifesto .ch.lit{color:var(--ink)}
-.about-sub{margin:36px auto 0;max-width:30em;font-size:18px;color:var(--ink-2)}
-
 /* ---------- 联系 ---------- */
-.contact{padding:60px 0 160px;text-align:center}
+.contact{padding:160px 0 160px;text-align:center}
 .contact h2{font-family:var(--display);font-weight:800;font-size:clamp(28px,3.4vw,44px);letter-spacing:-.03em;margin:0;color:var(--ink-2)}
 .contact .mail{display:inline-flex;align-items:baseline;gap:.25em;margin-top:22px;font:800 clamp(22px,6.2vw,96px)/1.05 var(--num);letter-spacing:-.04em;text-decoration:none;color:var(--ink);background:linear-gradient(var(--sun),var(--sun)) 0 100%/0 .08em no-repeat;transition:background-size .6s var(--ease),color .3s;overflow-wrap:anywhere}
 .contact .mail span{font-size:.6em;color:var(--sun);transition:transform .4s var(--spring)}
@@ -127,8 +119,6 @@ body.home{--bg:#0A0A0C;--ink:#F4F2EC;--ink-2:rgba(244,242,236,.62);--ink-3:rgba(
   .card .tag{display:none}
   .card.xl .ph{width:52%}
   .card.xl .ph.back{width:44%;left:52%}
-  .about{padding:140px 0 110px}
-  .about-sub{font-size:16px}
   .contact{padding-bottom:110px}
 }
 @media (prefers-reduced-motion:reduce){
