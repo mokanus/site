@@ -238,7 +238,7 @@ h1,h2,h3{text-wrap:balance}
 .cam-grid b{display:block;margin:8px 0 2px}
 .cam-grid span{font-size:14px;color:var(--ink-2)}
 
-/* ---------- 咕噜账本 / 双人联机掌机模拟器 ---------- */
+/* ---------- 咕噜账本 / 双人掌机 ---------- */
 .t-gulu{--disc:var(--c-gulu);--tint:var(--c-gulu)}
 .coin{position:absolute;width:40px;height:40px;border-radius:50%;background:var(--gold);box-shadow:inset 0 0 0 3px #FFE6A0,inset 0 0 0 5px var(--gold-d),0 8px 16px -6px rgba(0,0,0,.3);display:grid;place-items:center;font:800 16px var(--num);color:#6B4A15;z-index:3}
 .coins-rain{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
