@@ -44,7 +44,7 @@ current_release() {
 # 把 nginx 配置里的 release 从 $1 换成 $2：先备份，nginx -t 不过就还原
 switch_release() {
   local from="$1" to="$2" bak="$NGINX_CONF.bak-site-$(date +%Y%m%d-%H%M%S)"
-  say "切换 nginx：releases/$from → releases/$to（备份到 $bak）"
+  say "切换 nginx：releases/$from → releases/${to}（备份到 ${bak}）"
   remote bash -s -- "$NGINX_CONF" "$bak" "$from" "$to" "$REMOTE_ROOT" <<'REMOTE'
 set -euo pipefail
 conf="$1"; bak="$2"; from="$3"; to="$4"; root="$5"
@@ -71,7 +71,7 @@ verify() {
     if [ "$code" != 200 ]; then
       echo "  ✗ $code  $url"; fail=1
     elif [ "$(sha "$tmp")" != "$(sha "$dir/$path")" ]; then
-      echo "  ✗ 内容不一致  $url（检查 nginx 里有没有为这个路径加 location，见 docs/DEPLOY.md）"; fail=1
+      echo "  ✗ 内容不一致  ${url}（检查 nginx 里有没有为这个路径加 location，见 docs/DEPLOY.md）"; fail=1
     else
       echo "  ✓ 200  $url"
     fi
@@ -79,7 +79,7 @@ verify() {
   for pair in "/games 301" "/games.html 301" "/apps.html 301"; do
     url="$SITE_URL${pair% *}"
     code="$(curl -sS -o /dev/null -w '%{http_code}' "$url" || echo 000)"
-    if [ "$code" = "${pair#* }" ]; then echo "  ✓ $code  $url"; else echo "  ✗ $code（应为 ${pair#* }）  $url"; fail=1; fi
+    if [ "$code" = "${pair#* }" ]; then echo "  ✓ $code  $url"; else echo "  ✗ ${code}（应为 ${pair#* }）  $url"; fail=1; fi
   done
   rm -f "$tmp"
   return $fail
@@ -125,7 +125,7 @@ cmd_deploy() {
   switch_release "$cur" "$ts"
 
   if verify "$WORK"; then
-    say "发布完成：$SITE_URL 现在是 $(git log -1 --format=%h) （release $ts）"
+    say "发布完成：$SITE_URL 现在是 $(git log -1 --format=%h) （release ${ts}）"
     say "回滚命令：scripts/deploy-funbits.sh rollback $cur"
   else
     warn "校验未全部通过。确认有问题就执行：scripts/deploy-funbits.sh rollback $cur"
@@ -143,7 +143,7 @@ cmd_rollback() {
   fi
   [ "$target" != "$cur" ] || die "线上已经是 $target"
   switch_release "$cur" "$target"
-  say "已回滚到 $target（线上是 $(remote "cat '$REMOTE_ROOT/releases/$target/REVISION' 2>/dev/null || echo '该 release 没有 REVISION 记录'")）"
+  say "已回滚到 ${target}（线上是 $(remote "cat '$REMOTE_ROOT/releases/$target/REVISION' 2>/dev/null || echo '该 release 没有 REVISION 记录'")）"
 }
 
 cmd_status() {
