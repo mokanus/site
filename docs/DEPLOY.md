@@ -30,7 +30,7 @@ cp scripts/deploy.env.example scripts/deploy.env
 
 - 每次发布是一个独立目录：`/var/www/funbits/releases/<时间戳>`（格式 `YYYYMMDD-HHMMSS`），里面的 `REVISION` 记录了对应的提交。旧目录不删，回滚就是切回旧目录。
 - nginx 配置是 `/etc/nginx/conf.d/8bit-portal.conf`，里面有四个站点：
-  - `guluclub.com`：官网。走官网目录的有 `/`、`/apps/`、`/assets/`、`/games/artofwar/`、`/favicon.ico`、`/site.webmanifest`；`/games`、`/games/*`、`/guide` 301 到 `game.guluclub.com`；其他未知路径 404。release 路径只在这个 server 块里出现。
+  - `guluclub.com`：官网。走官网目录的有 `/`、`/apps/`、`/assets/`、`/games/artofwar/`、`/favicon.ico`、`/site.webmanifest`、`/app-ads.txt`（AdMob 授权声明）；`/games`、`/games/*`、`/guide` 301 到 `game.guluclub.com`；其他未知路径 404。release 路径只在这个 server 块里出现。
   - `www.guluclub.com`：301 到 `guluclub.com`。
   - `game.guluclub.com`：整站反代到 3000 端口的 Next.js NES 游戏大厅。
   - `www.funbits.cn`（旧域名）：只做跳转。`/games*`、`/guide*`、`/_next*` 跳到 `game.guluclub.com`，其余（包括 `/games/artofwar/`）跳到 `guluclub.com` 同一路径，App Store 里填的旧链接靠它继续可用。
@@ -45,7 +45,7 @@ cp scripts/deploy.env.example scripts/deploy.env
 3. **上传**：传到新目录 `/var/www/funbits/releases/<时间戳>`，此时线上还没变。
 4. **切换路径**：从 nginx 配置里读出当前在用的 release 时间戳（必须只有一个，否则停下让人检查），备份配置为 `8bit-portal.conf.bak-site-<时间戳>`，把配置里的旧时间戳全部换成新时间戳。
 5. **nginx -t 后 reload**：`nginx -t` 不通过就自动还原配置并退出，线上不受影响；通过了才 reload。
-6. **逐页校验**：仓库里每个 `.html` 页面，加上 `site.css`、`site.js`、`favicon.ico`、`site.webmanifest`，都要求返回 200 且内容和本地逐字节一致；同时确认 `/games` 仍是 200（NES 大厅没被挡住）、`games.html` / `apps.html` 仍是 301。
+6. **逐页校验**：仓库里每个 `.html` 页面，加上 `site.css`、`site.js`、`favicon.ico`、`site.webmanifest`、`app-ads.txt`，都要求返回 200 且内容和本地逐字节一致；同时确认 `/games` 仍是 200（NES 大厅没被挡住）、`games.html` / `apps.html` 仍是 301。
 
 其他命令：
 
