@@ -75,7 +75,7 @@ verify() {
     else
       echo "  ✓ 200  $url"
     fi
-  done < <(cd "$dir" && find . -name '*.html' | sed 's#^\./##' | sort; printf '%s\n' assets/site.css assets/site.js favicon.ico site.webmanifest)
+  done < <(cd "$dir" && find . -name '*.html' | sed 's#^\./##' | sort; printf '%s\n' assets/site.css assets/site.js favicon.ico site.webmanifest app-ads.txt)
   for pair in "/games 301" "/games.html 301" "/apps.html 301"; do
     url="$SITE_URL${pair% *}"
     code="$(curl -sS -o /dev/null -w '%{http_code}' "$url" || echo 000)"
