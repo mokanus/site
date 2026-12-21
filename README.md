@@ -35,7 +35,7 @@ python3 -m http.server 8765
 
 ## 缓存
 
-页面里的 `site.css?v=13`、`site.js?v=6`、`home.css?v=4` 是版本号，改了样式或脚本后把所有页面里的版本号加一，访客就会拿到新文件。
+页面里的 `site.css?v=13`、`site.js?v=6`、`pro.css?v=2`、`pro.js?v=2` 是版本号，改了样式或脚本后把所有页面里的版本号加一，访客就会拿到新文件。
 
 ## 图片来源
 
@@ -49,9 +49,9 @@ python3 -m http.server 8765
 - `favicon-32.png`、`favicon.ico`、`apple-touch-icon.png`、`icon-192.png`、`icon-512.png`：近黑底 `#0D0D0F` 上放气泡主标；`icon-maskable-512.png` 主标缩小留出安全区
 - 咕噜品牌素材包（猫形象、人形咕噜等，规范见 [assets/img/brand/BRAND.md](assets/img/brand/BRAND.md)）仍保留在 `assets/img/brand/`，供 App、漫画和 `assets/gulu-cheer/` 动画使用，官网页面不引用
 
-## 视觉（2026-12 第二次改版）
+## 视觉（2026-12 游戏公司版）
 
-- 首页（`assets/home.css`）：深色电影感。首屏是倾斜的作品截图墙缓慢流动（缩略图在 `assets/img/wall/`），中间大标题，金色光晕跟随鼠标；下面是深色便当格作品卡（鼠标处亮起产品色）、大号邮箱。文案尽量短。
+- 首页（`assets/pro.css` + `assets/pro.js`）：深色 `#08090B`、金色点缀。首屏是整屏主视觉轮播（齐射大轰炸、战争艺术），7 秒自动切换，鼠标悬停暂停，底部切换条带进度，手机可左右滑；下面是上架平台滚动条、游戏大卡、应用列表、商务合作。按钮和游戏卡用切角造型。
 - 产品页：白底、粗黑大字、大圆角彩色卡片（`assets/site.css`），每款产品一种底色，用 `body` 上的 `t-*` 类切换；战争艺术保留深色 + 青色 HUD（`body.dark`）。
 - 顶栏和页脚全站统一：导航只有“作品 / 联系”，页脚是邮箱 + 各产品隐私政策和用户协议 + 备案号。
 - 字体：标题用 `Gulu Display`，拉丁字母和数字是 Inter Display ExtraBold（`fonts/inter-display-extrabold.woff2`），汉字是 Noto Sans SC 800（`fonts/noto-sans-sc-heavy.woff2`，只含全站标题用到的字）。**新增或改了标题文字后要重新裁剪这个字体**，否则缺的字会退回系统黑体。正文用系统字体。
