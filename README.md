@@ -35,7 +35,7 @@ python3 -m http.server 8765
 
 ## 缓存
 
-页面里的 `site.css?v=13`、`site.js?v=6`、`pro.css?v=1`、`pro.js?v=1` 是版本号，改了样式或脚本后把所有页面里的版本号加一，访客就会拿到新文件。
+页面里的 `site.css?v=13`、`site.js?v=6`、`pro.css?v=2`、`pro.js?v=2` 是版本号，改了样式或脚本后把所有页面里的版本号加一，访客就会拿到新文件。
 
 ## 图片来源
 
