@@ -12,6 +12,7 @@
 | `apps/pelican/` | 鹈鹕壁纸（Mac）：同上 |
 | `games/artofwar/` | 战争艺术：同上 |
 | `games/salvo/` | 齐射大轰炸（iPhone/iPad 像素画益智闯关）：同上 |
+| `apps/island/` | 冲吧岛主（iPhone 跑酷闯关和海岛经营）：产品页、`privacy.html` 隐私政策。放在 `apps/` 下，nginx 不用新增路径 |
 | `app-ads.txt` | AdMob 广告授权声明（https://guluclub.com/app-ads.txt），nginx 里单独有一条 location |
 | `assets/` | 样式 `site.css`、交互动效 `site.js`、字体与图片 |
 
