@@ -36,7 +36,7 @@ python3 -m http.server 8765
 
 ## 缓存
 
-页面里的 `site.css?v=13`、`site.js?v=6`、`pro.css?v=2`、`pro.js?v=2` 是版本号，改了样式或脚本后把所有页面里的版本号加一，访客就会拿到新文件。
+页面里的 `site.css?v=13`、`site.js?v=6`、`pro.css?v=3`、`pro.js?v=3`、`gulu-splash.js?v=1`、`intro.js?v=1` 是版本号，改了样式或脚本后把所有页面里的版本号加一，访客就会拿到新文件。
 
 ## 图片来源
 
@@ -46,8 +46,13 @@ python3 -m http.server 8765
 
 2026-12 第二次改版起，网站不再用猫形象和牛皮纸元素。
 
-- `assets/img/logo.svg`：现用主标，三颗金黄气泡（取“咕噜”冒泡的声音），用于顶栏和页脚
-- `favicon-32.png`、`favicon.ico`、`apple-touch-icon.png`、`icon-192.png`、`icon-512.png`：近黑底 `#0D0D0F` 上放气泡主标；`icon-maskable-512.png` 主标缩小留出安全区
+2026-12-26 起官网和所有游戏统一用玩石引擎（pebble-engine）里的「咕噜 Game」厂牌：弯成字母 G 的小恐龙。
+
+- `assets/img/logo.svg`：主标，就是引擎 `assets/brand/gulu/gulu-mark.svg`，用于顶栏和页脚
+- `favicon-32.png`、`favicon.ico`、`apple-touch-icon.png`、`icon-192.png`、`icon-512.png`、`icon-maskable-512.png`：沙黄底 `#FFE3A8` 上放小恐龙，和引擎的 `gulu-badge.png` 一致
+- 首页开场动画：和游戏里同一段（小恐龙醒来、甩身变成 G、跳出“咕噜 GULU GAME”，镜头钻进 G 的圆洞露出首页）。`assets/gulu-splash.js` 由 `scripts/build-gulu-splash.sh <pebble-engine 路径>` 从引擎 `@kit/brand` 打包生成，不要手改，引擎里的开场改了就重跑一次；`assets/intro.js` 负责在网页上放：每个浏览器会话放一次，点一下、按键或滚动跳过，系统开了“减少动态效果”时不放，`?intro=1` 强制重放、`?intro=0` 不放
+- 金色点缀 `--sun` 在首页用小恐龙背刺的颜色 `#FFB52E`
+- 原来的三颗金黄气泡标志已停用
 - 咕噜品牌素材包（猫形象、人形咕噜等，规范见 [assets/img/brand/BRAND.md](assets/img/brand/BRAND.md)）仍保留在 `assets/img/brand/`，供 App、漫画和 `assets/gulu-cheer/` 动画使用，官网页面不引用
 
 ## 视觉（2026-12 游戏公司版）
