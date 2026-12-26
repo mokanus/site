@@ -2,134 +2,203 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>咕噜公社 — 让每天好玩一点</title>
-<meta name="description" content="咕噜公社是一间独立小工作室，做齐射大轰炸、战争艺术、随便走、咕噜账本、糖光、记一忘三二、鹈鹕壁纸和双人掌机。不要账号，不接广告。">
-<meta name="theme-color" content="#08090B">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>咕噜公社 · 咕噜 Game — 让每天好玩一点</title>
+<meta name="description" content="咕噜公社是一间独立小工作室，做齐射大轰炸、战争艺术、冲吧岛主、搜了个喵、一起偷菜吧、八十一难、中国象棋、随便走、咕噜账本、糖光、记一忘三二、鹈鹕壁纸、双人掌机。">
+<meta name="theme-color" content="#07302E">
 <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" sizes="180x180">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="assets/fonts/noto-sans-sc-heavy.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=13">
-<link rel="stylesheet" href="assets/pro.css?v=3">
-<script src="assets/pro.js?v=3" defer></script>
-<script src="assets/site.js?v=6" defer></script>
+<link rel="stylesheet" href="assets/v3/site.css?v=1">
+<script src="assets/v3/site.js?v=1" defer></script>
+<script type="application/json" id="portal-data">{"portal":[{"src":"assets/img/salvo/shot-1.webp","pos":[0.5,0.5]},{"src":"assets/img/island/01-gates.webp","pos":[0.5,0.5]},{"src":"assets/img/kitten/cover.webp","pos":[0.5,0.5]},{"src":"assets/img/harvest/cover.webp","pos":[0.5,0.5]},{"src":"assets/img/trials81/cover.webp","pos":[0.5,0.5]},{"src":"assets/img/war/battle.webp","pos":[0.5,0.5]},{"src":"assets/img/gulu/home-pink.webp","pos":[0.5,0.5]},{"src":"assets/img/pelican/day-bike.webp","pos":[0.5,0.5]}],"items":[{"slug":"salvo","name":"齐射大轰炸","en":"SALVO BLAST","genre":"休闲益智","devices":"iPhone · iPad · 微信小游戏","dir":"games/salvo","icon":"assets/img/salvo/icon.png","accent":"#5B8CFF","status":"live","tagline":"排好导弹车，一关轰开一幅像素画","links":[{"url":"https://apps.apple.com/app/id6844928147","name":"App Store","icon":"appstore.svg"},{"url":"https://tap.cn/mGqAgAYq","name":"TapTap","icon":"taptap.png"}]},{"slug":"island","name":"冲吧岛主","en":"ISLAND RUSH","genre":"跑酷闯关 · 模拟经营","devices":"iPhone · 微信小游戏","dir":"apps/island","icon":"assets/img/island/icon.webp","accent":"#77D2EC","status":"soon","tagline":"跑完捡钱，回岛开店","links":[]},{"slug":"kitten","name":"搜了个喵","en":"MEOW SEARCH","genre":"三消益智","devices":"iPhone · 微信小游戏","dir":"apps/kitten","icon":"assets/img/kitten/icon.webp","accent":"#F28E4D","status":"soon","tagline":"三消闯关，把流浪猫带回家","links":[]},{"slug":"harvest","name":"一起偷菜吧","en":"SNEAKY HARVEST","genre":"休闲模拟经营","devices":"微信小游戏 · 233 乐园","dir":"apps/harvest","icon":"assets/img/harvest/icon.webp","accent":"#99D876","status":"soon","tagline":"种菜、串门，顺手偷一颗","links":[]},{"slug":"trials81","name":"八十一难","en":"81 TRIALS","genre":"肉鸽动作","devices":"iPhone","dir":"apps/trials81","icon":"assets/img/trials81/icon.webp","accent":"#22C3B8","status":"dev","tagline":"师徒四人，一路打过去","links":[]},{"slug":"artofwar","name":"战争艺术","en":"ART OF WAR","genre":"即时战略","devices":"Mac · PC","dir":"games/artofwar","icon":"assets/img/artofwar-icon.svg","accent":"#5FE0CF","status":"soon","tagline":"2059，指挥你的军队，夺回和平","links":[]},{"slug":"gulu","name":"咕噜账本","en":"GULU LEDGER","genre":"记账","devices":"iPhone","dir":"apps/gulu","icon":"assets/img/gulu-icon.png","accent":"#FF86AA","status":"live","tagline":"住在灵动岛里的记账本","links":[{"url":"https://apps.apple.com/app/id6823441846","name":"App Store","icon":"appstore.svg"}]},{"slug":"pelican","name":"鹈鹕壁纸","en":"PELICAN WALLPAPER","genre":"Mac 动态壁纸","devices":"Mac","dir":"apps/pelican","icon":"assets/img/pelican-icon.png","accent":"#F6C77C","status":"soon","tagline":"会动的手绘桌面","links":[]}]}</script>
 </head>
-<body class="pro">
+<body class="home">
 <script src="assets/gulu-splash.js?v=1"></script>
-<script src="assets/intro.js?v=1"></script>
+<script src="assets/v3/mascot.js?v=1"></script>
+<script src="assets/v3/intro.js?v=1"></script>
 <a class="skip" href="#main">跳到正文</a>
-<header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="36" height="36"><span>咕噜公社</span></a>
-  <nav class="nav" aria-label="主导航"><a href="index.html#works">游戏</a><a href="index.html#apps">应用</a><a class="nav-cta" href="index.html#contact">商务合作</a></nav>
+<header class="top" data-top><div class="wrap">
+  <a class="brand" href="index.html" aria-label="咕噜公社首页"><canvas class="brand-dino" data-mascot="mini" aria-hidden="true"></canvas><span>咕噜公社</span></a>
+  <nav class="nav" aria-label="主导航"><a href="index.html#games">游戏</a><a href="index.html#apps">应用</a><a href="index.html#where">在哪里玩</a><a href="index.html#contact">合作</a></nav>
 </div></header>
-<div class="scrollbar" aria-hidden="true"><i></i></div>
 <main id="main">
 
-<section class="stage" aria-roledescription="carousel" aria-label="主打游戏">
-  <div class="slides">
-    <article class="slide is-on" data-slide="0" aria-label="齐射大轰炸">
-      <div class="art"><div class="pan"><img src="assets/img/salvo/shot-1.webp" alt="" fetchpriority="high"></div></div>
-      <div class="wrap copy">
-        <span class="label"><i></i>NEW RELEASE · 新作上线</span>
-        <h1><span class="en">SALVO BLAST</span>齐射大轰炸</h1>
-        <p>排好导弹车，一关轰开一幅像素画。</p>
-        <div class="cta">
-          <a class="btn gold" href="https://tap.cn/mGqAgAYq" target="_blank" rel="noopener"><img src="assets/img/platforms/taptap.png" alt="">TapTap 畅玩</a>
-          <a class="btn" href="https://www.233leyuan.com/game-detail/2740171" target="_blank" rel="noopener"><img src="assets/img/platforms/233.png" alt="">233 乐园</a>
-          <a class="btn ghost" href="games/salvo/">了解更多<span aria-hidden="true">→</span></a>
-        </div>
+<section class="hero" aria-label="咕噜公社">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="kick" data-rise>GULU GAME · 独立游戏与应用</span>
+      <h1 data-rise><span class="l">让每天</span><span class="l">好玩一点</span></h1>
+      <p class="hero-sub" data-rise>7 款游戏，6 款应用。4 款已经可以下载。</p>
+      <div class="now" data-rise aria-live="polite">
+        <a class="now-card" href="games/salvo/" data-now>
+          <img class="now-icon" src="assets/img/salvo/icon.png" alt="">
+          <span class="now-text"><small>休闲益智 · iPhone · iPad · 微信小游戏</small><b>齐射大轰炸</b><em>排好导弹车，一关轰开一幅像素画</em></span>
+          <i aria-hidden="true">→</i>
+        </a>
+        <div class="now-dots" role="group" aria-label="切换圆洞里的作品"><button type="button" data-go="0" aria-label="齐射大轰炸" aria-pressed="true"><img src="assets/img/salvo/icon.png" alt=""></button><button type="button" data-go="1" aria-label="冲吧岛主" aria-pressed="false"><img src="assets/img/island/icon.webp" alt=""></button><button type="button" data-go="2" aria-label="搜了个喵" aria-pressed="false"><img src="assets/img/kitten/icon.webp" alt=""></button><button type="button" data-go="3" aria-label="一起偷菜吧" aria-pressed="false"><img src="assets/img/harvest/icon.webp" alt=""></button><button type="button" data-go="4" aria-label="八十一难" aria-pressed="false"><img src="assets/img/trials81/icon.webp" alt=""></button><button type="button" data-go="5" aria-label="战争艺术" aria-pressed="false"><img src="assets/img/artofwar-icon.svg" alt=""></button><button type="button" data-go="6" aria-label="咕噜账本" aria-pressed="false"><img src="assets/img/gulu-icon.png" alt=""></button><button type="button" data-go="7" aria-label="鹈鹕壁纸" aria-pressed="false"><img src="assets/img/pelican-icon.png" alt=""></button></div>
       </div>
-    </article>
-    <article class="slide" data-slide="1" aria-label="战争艺术">
-      <div class="art"><div class="pan"><img src="assets/img/war/battle.webp" alt="" loading="lazy"></div></div>
-      <div class="wrap copy">
-        <span class="label"><i></i>REAL-TIME STRATEGY · 即时战略</span>
-        <h2 class="h1"><span class="en">ART OF WAR</span>战争艺术</h2>
-        <p>2059，指挥你的军队，夺回和平。</p>
-        <div class="cta">
-          <a class="btn gold" href="games/artofwar/">了解更多<span aria-hidden="true">→</span></a>
-          <span class="plat-txt">Mac · PC</span>
-        </div>
-      </div>
-    </article>
+    </div>
+    <div class="hero-dino">
+      <canvas data-hero-mascot aria-label="咕噜小恐龙，点它一下" role="img"></canvas>
+      <span class="hero-hint" aria-hidden="true">戳戳它</span>
+    </div>
   </div>
-  <div class="wrap gtabs" role="group" aria-label="切换游戏">
-    <button class="gtab is-on" aria-pressed="true" data-go="0"><img src="assets/img/salvo/icon.png" alt=""><span><b>齐射大轰炸</b><small>iPhone · iPad · 小游戏</small></span><i class="bar"><i></i></i></button>
-    <button class="gtab" aria-pressed="false" data-go="1"><img src="assets/img/artofwar-icon.svg" alt=""><span><b>战争艺术</b><small>Mac · PC</small></span><i class="bar"><i></i></i></button>
-  </div>
-  <a class="cue" href="#works" aria-label="向下看游戏"><span>SCROLL</span><i></i></a>
+  <a class="cue" href="#games" aria-label="往下看作品"><i></i></a>
 </section>
 
-<div class="ticker" aria-label="上架平台">
-  <div class="run">
-    <span>iPhone</span><span>iPad</span><span>Mac</span><span>PC</span><span><img src="assets/img/platforms/taptap.png" alt="">TapTap</span><span><img src="assets/img/platforms/233.png" alt="">233 乐园</span><span><img src="assets/img/platforms/wechat.png" alt="">微信小游戏</span>
-    <span aria-hidden="true">iPhone</span><span aria-hidden="true">iPad</span><span aria-hidden="true">Mac</span><span aria-hidden="true">PC</span><span aria-hidden="true"><img src="assets/img/platforms/taptap.png" alt="">TapTap</span><span aria-hidden="true"><img src="assets/img/platforms/233.png" alt="">233 乐园</span><span aria-hidden="true"><img src="assets/img/platforms/wechat.png" alt="">微信小游戏</span>
-  </div>
-</div>
-
-<section class="sec" id="works"><div class="wrap">
-  <header class="sec-head reveal"><span class="kick">01 · GAMES</span><h2>游戏</h2></header>
+<section class="sec" id="games"><div class="wrap">
+  <header class="sec-head reveal"><span class="kick">01 · GAMES</span><h2>游戏</h2><p>7 款 · 1 款已上线</p></header>
   <div class="games">
-    <a class="gcard reveal" href="games/salvo/">
-      <span class="glare" aria-hidden="true"></span><div class="gart"><img src="assets/img/salvo/shot-1.webp" alt="齐射大轰炸主视觉" loading="lazy"></div>
+    <a class="gcard reveal" href="games/salvo/" style="--accent:#5B8CFF;--d:0s" data-look>
+      <div class="gart"><img src="assets/img/salvo/shot-1.webp" alt="齐射大轰炸画面" loading="lazy"></div>
+      <span class="pill s-live">已上线</span>
       <div class="ginfo">
-        <img class="gicon" src="assets/img/salvo/icon.png" alt="">
-        <div><h3>齐射大轰炸</h3><p>休闲益智 · iPhone / iPad / 小游戏</p></div>
-        <span class="plats" aria-label="平台：TapTap、233 乐园、微信小游戏"><img src="assets/img/platforms/taptap.png" alt=""><img src="assets/img/platforms/233.png" alt=""><img src="assets/img/platforms/wechat.png" alt=""></span>
+        <img class="gicon" src="assets/img/salvo/icon.png" alt="" loading="lazy">
+        <div class="gtext"><h3>齐射大轰炸</h3><p>排好导弹车，一关轰开一幅像素画</p></div>
       </div>
-      <span class="enter" aria-hidden="true">了解更多 →</span>
+      <div class="gmeta"><span>休闲益智 · iPhone · iPad · 微信小游戏</span><span class="plats"><img class="live" src="assets/img/platforms/appstore.svg" alt="App Store" title="App Store"><img class="live" src="assets/img/platforms/taptap.png" alt="TapTap" title="TapTap"><img class="live" src="assets/img/platforms/233.png" alt="233 乐园" title="233 乐园"><img class="soon" src="assets/img/platforms/wechat.png" alt="微信小游戏" title="微信小游戏 · 即将上线"></span></div>
     </a>
-    <a class="gcard reveal" href="games/artofwar/" style="--d:.08s">
-      <span class="glare" aria-hidden="true"></span><div class="gart"><img src="assets/img/war/globe.webp" alt="战争艺术主视觉" loading="lazy"></div>
+    <a class="gcard reveal" href="games/artofwar/" style="--accent:#5FE0CF;--d:0.06s" data-look>
+      <div class="gart"><img src="assets/img/war/battle.webp" alt="战争艺术画面" loading="lazy"></div>
+      <span class="pill s-soon">即将上线</span>
       <div class="ginfo">
-        <img class="gicon" src="assets/img/artofwar-icon.svg" alt="">
-        <div><h3>战争艺术</h3><p>即时战略 · Mac / PC</p></div>
+        <img class="gicon" src="assets/img/artofwar-icon.svg" alt="" loading="lazy">
+        <div class="gtext"><h3>战争艺术</h3><p>2059，指挥你的军队，夺回和平</p></div>
       </div>
-      <span class="enter" aria-hidden="true">了解更多 →</span>
+      <div class="gmeta"><span>即时战略 · Mac · PC</span><span class="plats"><img class="soon" src="assets/img/platforms/mac.svg" alt="Mac" title="Mac · 即将上线"><img class="soon" src="assets/img/platforms/pc.svg" alt="Windows" title="Windows · 即将上线"></span></div>
+    </a>
+    <a class="gcard reveal" href="apps/island/" style="--accent:#77D2EC;--d:0.12s" data-look>
+      <div class="gart"><img src="assets/img/island/01-gates.webp" alt="冲吧岛主画面" loading="lazy"></div>
+      <span class="pill s-soon">即将上线</span>
+      <div class="ginfo">
+        <img class="gicon" src="assets/img/island/icon.webp" alt="" loading="lazy">
+        <div class="gtext"><h3>冲吧岛主</h3><p>跑完捡钱，回岛开店</p></div>
+      </div>
+      <div class="gmeta"><span>跑酷闯关 · 模拟经营 · iPhone · 微信小游戏</span><span class="plats"><img class="soon" src="assets/img/platforms/appstore.svg" alt="App Store" title="App Store · 即将上线"><img class="soon" src="assets/img/platforms/233.png" alt="233 乐园" title="233 乐园 · 即将上线"><img class="soon" src="assets/img/platforms/wechat.png" alt="微信小游戏" title="微信小游戏 · 即将上线"></span></div>
+    </a>
+    <a class="gcard reveal" href="apps/kitten/" style="--accent:#F28E4D;--d:0s" data-look>
+      <div class="gart"><img src="assets/img/kitten/cover.webp" alt="搜了个喵画面" loading="lazy"></div>
+      <span class="pill s-soon">即将上线</span>
+      <div class="ginfo">
+        <img class="gicon" src="assets/img/kitten/icon.webp" alt="" loading="lazy">
+        <div class="gtext"><h3>搜了个喵</h3><p>三消闯关，把流浪猫带回家</p></div>
+      </div>
+      <div class="gmeta"><span>三消益智 · iPhone · 微信小游戏</span><span class="plats"><img class="soon" src="assets/img/platforms/wechat.png" alt="微信小游戏" title="微信小游戏 · 即将上线"><img class="soon" src="assets/img/platforms/appstore.svg" alt="App Store" title="App Store · 即将上线"><img class="soon" src="assets/img/platforms/xhs.svg" alt="小红书小游戏" title="小红书小游戏 · 即将上线"></span></div>
+    </a>
+    <a class="gcard reveal" href="apps/harvest/" style="--accent:#99D876;--d:0.06s" data-look>
+      <div class="gart"><img src="assets/img/harvest/cover.webp" alt="一起偷菜吧画面" loading="lazy"></div>
+      <span class="pill s-soon">即将上线</span>
+      <div class="ginfo">
+        <img class="gicon" src="assets/img/harvest/icon.webp" alt="" loading="lazy">
+        <div class="gtext"><h3>一起偷菜吧</h3><p>种菜、串门，顺手偷一颗</p></div>
+      </div>
+      <div class="gmeta"><span>休闲模拟经营 · 微信小游戏 · 233 乐园</span><span class="plats"><img class="soon" src="assets/img/platforms/wechat.png" alt="微信小游戏" title="微信小游戏 · 即将上线"><img class="soon" src="assets/img/platforms/233.png" alt="233 乐园" title="233 乐园 · 即将上线"></span></div>
+    </a>
+    <a class="gcard reveal" href="apps/trials81/" style="--accent:#22C3B8;--d:0.12s" data-look>
+      <div class="gart"><img src="assets/img/trials81/cover.webp" alt="八十一难画面" loading="lazy"></div>
+      <span class="pill s-dev">开发中</span>
+      <div class="ginfo">
+        <img class="gicon" src="assets/img/trials81/icon.webp" alt="" loading="lazy">
+        <div class="gtext"><h3>八十一难</h3><p>师徒四人，一路打过去</p></div>
+      </div>
+      <div class="gmeta"><span>肉鸽动作 · iPhone</span><span class="plats"><img class="soon" src="assets/img/platforms/appstore.svg" alt="App Store" title="App Store · 即将上线"></span></div>
+    </a>
+    <a class="gcard reveal" href="apps/chess/" style="--accent:#E0583B;--d:0s" data-look>
+      <div class="gart"><img src="assets/img/chess/cover.webp" alt="中国象棋画面" loading="lazy"></div>
+      <span class="pill s-dev">开发中</span>
+      <div class="ginfo">
+        <img class="gicon" src="assets/img/chess/icon.webp" alt="" loading="lazy">
+        <div class="gtext"><h3>中国象棋</h3><p>棋子会动的象棋</p></div>
+      </div>
+      <div class="gmeta"><span>棋类 · iPhone</span><span class="plats"><img class="soon" src="assets/img/platforms/appstore.svg" alt="App Store" title="App Store · 即将上线"></span></div>
     </a>
   </div>
 </div></section>
 
 <section class="sec" id="apps"><div class="wrap">
-  <header class="sec-head reveal"><span class="kick">02 · APPS</span><h2>应用</h2></header>
+  <header class="sec-head reveal"><span class="kick">02 · APPS</span><h2>应用</h2><p>6 款 · 3 款已上线</p></header>
   <div class="apps">
-    <a class="app reveal" href="apps/suibianzou/"><img src="assets/img/suibianzou/icon.png" alt=""><div><h3>随便走</h3><p>抽个目的地去散步</p></div><span class="os">iPhone</span></a>
-    <a class="app reveal" href="apps/gulu/" style="--d:.05s"><img src="assets/img/gulu-icon.png" alt=""><div><h3>咕噜账本</h3><p>住在灵动岛里的记账本</p></div><span class="os">iPhone</span></a>
-    <a class="app reveal" href="apps/tangguang/" style="--d:.1s"><img src="assets/img/tangguang-icon.svg" alt=""><div><h3>糖光</h3><p>屏幕变成柔光灯</p></div><span class="os">iPhone · iPad</span></a>
-    <a class="app reveal" href="apps/keepone/"><span class="ico-txt">记</span><div><h3>记一忘三二</h3><p>每天只记一件开心事</p></div><span class="os">iPhone</span></a>
-    <a class="app reveal" href="apps/pelican/" style="--d:.05s"><img src="assets/img/pelican-icon.png" alt=""><div><h3>鹈鹕壁纸</h3><p>会动的手绘桌面</p></div><span class="os">Mac</span></a>
-    <a class="app reveal" href="apps/handheld/" style="--d:.1s"><img src="assets/img/handheld-icon.png" alt=""><div><h3>双人掌机</h3><p>口袋里的复古掌机</p></div><span class="os">iPhone · iPad · Mac</span></a>
+    <a class="acard reveal" href="apps/gulu/" style="--accent:#FF86AA;--d:0s" data-look>
+      <div class="atop"><img class="aicon" src="assets/img/gulu-icon.png" alt="" loading="lazy"><span class="pill s-live">已上线</span></div>
+      <h3>咕噜账本</h3><p>住在灵动岛里的记账本</p>
+      <span class="adev">iPhone</span>
+      <div class="ashot portrait"><img src="assets/img/gulu/home-pink.webp" alt="" loading="lazy"></div>
+    </a>
+    <a class="acard reveal" href="apps/keepone/" style="--accent:#FFB86B;--d:0.06s" data-look>
+      <div class="atop"><img class="aicon" src="assets/img/keepone/icon.webp" alt="" loading="lazy"><span class="pill s-live">已上线</span></div>
+      <h3>记一忘三二</h3><p>每天只记一件开心事</p>
+      <span class="adev">iPhone</span>
+      <div class="ashot portrait"><img src="assets/img/keepone/journal.webp" alt="" loading="lazy"></div>
+    </a>
+    <a class="acard reveal" href="apps/handheld/" style="--accent:#3FB59F;--d:0.12s" data-look>
+      <div class="atop"><img class="aicon" src="assets/img/handheld-icon.png" alt="" loading="lazy"><span class="pill s-live">已上线</span></div>
+      <h3>双人掌机</h3><p>口袋里的复古掌机</p>
+      <span class="adev">iPhone · iPad · Mac</span>
+      <div class="ashot portrait"><img src="assets/img/handheld/shot-1.webp" alt="" loading="lazy"></div>
+    </a>
+    <a class="acard reveal" href="apps/suibianzou/" style="--accent:#B7E742;--d:0s" data-look>
+      <div class="atop"><img class="aicon" src="assets/img/suibianzou/icon.png" alt="" loading="lazy"><span class="pill s-soon">即将上线</span></div>
+      <h3>随便走</h3><p>抽个目的地去散步</p>
+      <span class="adev">iPhone</span>
+      <div class="ashot portrait"><img src="assets/img/suibianzou/shot-1.webp" alt="" loading="lazy"></div>
+    </a>
+    <a class="acard reveal" href="apps/tangguang/" style="--accent:#FF7A93;--d:0.06s" data-look>
+      <div class="atop"><img class="aicon" src="assets/img/tangguang-icon.svg" alt="" loading="lazy"><span class="pill s-soon">即将上线</span></div>
+      <h3>糖光</h3><p>屏幕变成柔光灯</p>
+      <span class="adev">iPhone · iPad</span>
+      <div class="ashot portrait"><img src="assets/img/tang/full-0.webp" alt="" loading="lazy"></div>
+    </a>
+    <a class="acard reveal" href="apps/pelican/" style="--accent:#F6C77C;--d:0.12s" data-look>
+      <div class="atop"><img class="aicon" src="assets/img/pelican-icon.png" alt="" loading="lazy"><span class="pill s-soon">即将上线</span></div>
+      <h3>鹈鹕壁纸</h3><p>会动的手绘桌面</p>
+      <span class="adev">Mac</span>
+      <div class="ashot landscape"><img src="assets/img/pelican/day-bike.webp" alt="" loading="lazy"></div>
+    </a>
   </div>
 </div></section>
 
-<section class="biz" id="contact">
-  <div class="biz-art" aria-hidden="true"><img src="assets/img/war/menu-bg.webp" alt="" loading="lazy"></div>
-  <div class="wrap">
-    <span class="kick reveal">03 · BUSINESS</span>
-    <h2 class="reveal">商务合作</h2>
-    <p class="reveal">发行、渠道、媒体合作，欢迎来信。</p>
-    <div class="mail-row reveal"><a class="mail" href="mailto:liaotao.studio@gmail.com"><svg class="m-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>liaotao.studio@gmail.com</a><button class="copy-btn" type="button" data-copy="liaotao.studio@gmail.com"><span>复制</span></button></div>
+<section class="sec" id="where"><div class="wrap">
+  <header class="sec-head reveal"><span class="kick">03 · WHERE TO PLAY</span><h2>在哪里玩</h2></header>
+  <div class="wheres"><div class="where reveal">
+      <div class="wh"><img src="assets/img/platforms/appstore.svg" alt="" width="48" height="48"><div><h3>App Store</h3><p>4 款已上线</p></div></div>
+      <div class="wl"><a href="https://apps.apple.com/app/id6844928147" target="_blank" rel="noopener"><img src="assets/img/salvo/icon.png" alt="">齐射大轰炸<i>↗</i></a><a class="soon" href="apps/island/"><img src="assets/img/island/icon.webp" alt="">冲吧岛主<em>即将上线</em></a><a class="soon" href="apps/kitten/"><img src="assets/img/kitten/icon.webp" alt="">搜了个喵<em>即将上线</em></a><a class="soon" href="apps/trials81/"><img src="assets/img/trials81/icon.webp" alt="">八十一难<em>即将上线</em></a><a class="soon" href="apps/chess/"><img src="assets/img/chess/icon.webp" alt="">中国象棋<em>即将上线</em></a><a class="soon" href="apps/suibianzou/"><img src="assets/img/suibianzou/icon.png" alt="">随便走<em>即将上线</em></a><a href="https://apps.apple.com/app/id6823441846" target="_blank" rel="noopener"><img src="assets/img/gulu-icon.png" alt="">咕噜账本<i>↗</i></a><a class="soon" href="apps/tangguang/"><img src="assets/img/tangguang-icon.svg" alt="">糖光<em>即将上线</em></a><a href="https://apps.apple.com/app/id6829941856" target="_blank" rel="noopener"><img src="assets/img/keepone/icon.webp" alt="">记一忘三二<i>↗</i></a><a href="https://apps.apple.com/app/id6836303672" target="_blank" rel="noopener"><img src="assets/img/handheld-icon.png" alt="">双人掌机<i>↗</i></a></div>
+    </div><div class="where reveal">
+      <div class="wh"><img src="assets/img/platforms/taptap.png" alt="" width="48" height="48"><div><h3>TapTap</h3><p>1 款已上线</p></div></div>
+      <div class="wl"><a href="https://tap.cn/mGqAgAYq" target="_blank" rel="noopener"><img src="assets/img/salvo/icon.png" alt="">齐射大轰炸<i>↗</i></a></div>
+    </div><div class="where reveal">
+      <div class="wh"><img src="assets/img/platforms/233.png" alt="" width="48" height="48"><div><h3>233 乐园</h3><p>1 款已上线</p></div></div>
+      <div class="wl"><a href="https://www.233leyuan.com/game-detail/2740171" target="_blank" rel="noopener"><img src="assets/img/salvo/icon.png" alt="">齐射大轰炸<i>↗</i></a><a class="soon" href="apps/island/"><img src="assets/img/island/icon.webp" alt="">冲吧岛主<em>即将上线</em></a><a class="soon" href="apps/harvest/"><img src="assets/img/harvest/icon.webp" alt="">一起偷菜吧<em>即将上线</em></a></div>
+    </div><div class="where reveal">
+      <div class="wh"><img src="assets/img/platforms/wechat.png" alt="" width="48" height="48"><div><h3>微信小游戏</h3><p>即将上线</p></div></div>
+      <div class="wl"><a class="soon" href="games/salvo/"><img src="assets/img/salvo/icon.png" alt="">齐射大轰炸<em>即将上线</em></a><a class="soon" href="apps/island/"><img src="assets/img/island/icon.webp" alt="">冲吧岛主<em>即将上线</em></a><a class="soon" href="apps/kitten/"><img src="assets/img/kitten/icon.webp" alt="">搜了个喵<em>即将上线</em></a><a class="soon" href="apps/harvest/"><img src="assets/img/harvest/icon.webp" alt="">一起偷菜吧<em>即将上线</em></a></div>
+    </div><div class="where reveal">
+      <div class="wh"><img src="assets/img/platforms/xhs.svg" alt="" width="48" height="48"><div><h3>小红书小游戏</h3><p>即将上线</p></div></div>
+      <div class="wl"><a class="soon" href="apps/kitten/"><img src="assets/img/kitten/icon.webp" alt="">搜了个喵<em>即将上线</em></a></div>
+    </div></div>
+</div></section>
+
+<section class="biz" id="contact"><div class="wrap">
+  <div class="biz-in reveal">
+    <canvas class="biz-dino" data-mascot="peek" aria-hidden="true"></canvas>
+    <div><span class="kick">04 · CONTACT</span><h2>商务合作</h2><p>发行、渠道、媒体合作，欢迎来信。</p>
+    <div class="mail-row"><a class="mail" href="mailto:liaotao.studio@gmail.com">liaotao.studio@gmail.com</a><button class="copy" type="button" data-copy="liaotao.studio@gmail.com">复制</button></div></div>
   </div>
-</section>
+</div></section>
 
 </main>
 <footer class="foot"><div class="wrap">
   <div class="foot-top">
-    <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="36" height="36"><span>咕噜公社</span></a>
-    <a class="foot-mail" href="mailto:liaotao.studio@gmail.com">liaotao.studio@gmail.com</a>
+    <a class="brand" href="index.html"><canvas class="brand-dino" data-mascot="mini" aria-hidden="true"></canvas><span>咕噜公社</span></a>
+    <div class="foot-mail"><a href="mailto:liaotao.studio@gmail.com">liaotao.studio@gmail.com</a><button class="copy" type="button" data-copy="liaotao.studio@gmail.com">复制</button></div>
   </div>
-  <div class="foot-legal" aria-label="隐私政策与用户协议">
-    <div><span>齐射大轰炸</span><a href="games/salvo/privacy.html">隐私</a><a href="games/salvo/terms.html">协议</a></div>
-    <div><span>战争艺术</span><a href="games/artofwar/privacy.html">隐私</a><a href="games/artofwar/terms.html">协议</a></div>
-    <div><span>咕噜账本</span><a href="apps/gulu/privacy.html">隐私</a><a href="apps/gulu/terms.html">协议</a></div>
-    <div><span>糖光</span><a href="apps/tangguang/privacy.html">隐私</a><a href="apps/tangguang/terms.html">协议</a></div>
-    <div><span>记一忘三二</span><a href="apps/keepone/privacy.html">隐私</a><a href="apps/keepone/terms.html">协议</a></div>
-    <div><span>鹈鹕壁纸</span><a href="apps/pelican/privacy.html">隐私</a><a href="apps/pelican/terms.html">协议</a></div>
-    <div><span>随便走</span><a href="apps/suibianzou/privacy.html">隐私</a><a href="apps/suibianzou/terms.html">协议</a></div>
-    <div><span>双人掌机</span><a href="apps/handheld/privacy.html">隐私</a></div>
+  <div class="foot-cols">
+    <div><h4>游戏</h4><a href="games/salvo/">齐射大轰炸</a><a href="games/artofwar/">战争艺术</a><a href="apps/island/">冲吧岛主</a><a href="apps/kitten/">搜了个喵</a><a href="apps/harvest/">一起偷菜吧</a><a href="apps/trials81/">八十一难</a><a href="apps/chess/">中国象棋</a></div>
+    <div><h4>应用</h4><a href="apps/suibianzou/">随便走</a><a href="apps/gulu/">咕噜账本</a><a href="apps/tangguang/">糖光</a><a href="apps/keepone/">记一忘三二</a><a href="apps/pelican/">鹈鹕壁纸</a><a href="apps/handheld/">双人掌机</a></div>
+    <div class="foot-legal"><h4>隐私政策与用户协议</h4><p><span>齐射大轰炸</span><a href="games/salvo/privacy.html">隐私</a><a href="games/salvo/terms.html">协议</a></p><p><span>战争艺术</span><a href="games/artofwar/privacy.html">隐私</a><a href="games/artofwar/terms.html">协议</a></p><p><span>冲吧岛主</span><a href="apps/island/privacy.html">隐私</a></p><p><span>随便走</span><a href="apps/suibianzou/privacy.html">隐私</a><a href="apps/suibianzou/terms.html">协议</a></p><p><span>咕噜账本</span><a href="apps/gulu/privacy.html">隐私</a><a href="apps/gulu/terms.html">协议</a></p><p><span>糖光</span><a href="apps/tangguang/privacy.html">隐私</a><a href="apps/tangguang/terms.html">协议</a></p><p><span>记一忘三二</span><a href="apps/keepone/privacy.html">隐私</a><a href="apps/keepone/terms.html">协议</a></p><p><span>鹈鹕壁纸</span><a href="apps/pelican/privacy.html">隐私</a><a href="apps/pelican/terms.html">协议</a></p><p><span>双人掌机</span><a href="apps/handheld/privacy.html">隐私</a></p></div>
   </div>
-  <div class="copy"><span>© 2026 咕噜公社</span><a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">湘ICP备2026048622号-1</a></div>
+  <div class="copyline"><span>© 2026 咕噜公社</span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">湘ICP备2026048622号-1</a></div>
 </div></footer>
 </body>
 </html>

@@ -2,134 +2,91 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>咕噜账本 · 养猫记账 — 咕噜公社</title>
-<meta name="description" content="咕噜账本：一只爱吃硬币的小圆猫，陪你每天记一笔。">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>咕噜账本 · 住在灵动岛里的记账本 — 咕噜公社</title>
+<meta name="description" content="一只爱吃硬币的小圆猫，陪你每天记一笔。每记一笔，咕噜就吃一条小鱼干。">
+<meta name="theme-color" content="#07302E">
 <link rel="icon" href="../../assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png" sizes="180x180">
 <link rel="manifest" href="../../site.webmanifest">
-<link rel="stylesheet" href="../../assets/site.css?v=13">
-<script src="../../assets/site.js?v=6" defer></script>
+<link rel="preload" href="../../assets/fonts/noto-sans-sc-heavy.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/v3/site.css?v=1">
+<script src="../../assets/v3/mascot.js?v=1" defer></script>
+<script src="../../assets/v3/site.js?v=1" defer></script>
 </head>
-<body class="t-gulu">
+<body class="product" style="--accent:#FF86AA">
 <a class="skip" href="#main">跳到正文</a>
-<header class="top"><div class="wrap">
-  <a class="brand" href="../../index.html"><img src="../../assets/img/logo.svg" alt="" width="36" height="36"><span>咕噜公社</span></a>
-  <nav class="nav" aria-label="主导航"><a href="../../index.html#works">作品</a><a class="nav-cta" href="../../index.html#contact">联系</a></nav>
+<header class="top" data-top><div class="wrap">
+  <a class="brand" href="../../index.html" aria-label="咕噜公社首页"><canvas class="brand-dino" data-mascot="mini" aria-hidden="true"></canvas><span>咕噜公社</span></a>
+  <nav class="nav" aria-label="主导航"><a href="../../index.html#games">游戏</a><a href="../../index.html#apps" aria-current="true">应用</a><a href="../../index.html#where">在哪里玩</a><a href="../../index.html#contact">合作</a></nav>
 </div></header>
 <main id="main">
 
-<section class="p-hero" data-picker-scope>
-  <div class="coins-rain" aria-hidden="true"></div>
-  <div class="wrap">
-    <div>
-      <img class="icon" src="../../assets/img/gulu-icon.png" alt="咕噜账本图标">
-      <h1 class="reveal">咕噜账本</h1>
-      <p class="lead reveal" style="--d:.1s">一只爱吃硬币的小圆猫，陪你每天记一笔。<br>每记一笔，咕噜就吃一条小鱼干。</p>
-      <div class="skins reveal" style="--d:.2s" data-picker data-auto="3000" role="group" aria-label="换一个皮肤看看"><button class="skin" type="button" data-pick="pink" aria-label="皮肤：草莓牛奶"><i style="--c:#FF86AA"></i>草莓牛奶</button><button class="skin" type="button" data-pick="mint" aria-label="皮肤：薄荷苏打"><i style="--c:#5FD0B1"></i>薄荷苏打</button><button class="skin" type="button" data-pick="butter" aria-label="皮肤：黄油饼干"><i style="--c:#FFC54A"></i>黄油饼干</button><button class="skin" type="button" data-pick="sky" aria-label="皮肤：晴天蓝"><i style="--c:#7EB6FF"></i>晴天蓝</button></div>
-      <div class="meta reveal" style="--d:.25s"><span>iPhone</span><span>免费下载</span><span>一次付费永久解锁</span><span>10 种语言</span><span>即将上架 App Store</span></div>
+<section class="p-hero">
+  <div class="p-bg soft" aria-hidden="true"><img src="../../assets/img/gulu/home-pink.webp" alt=""></div>
+  <div class="wrap p-hero-in">
+    <div class="p-copy">
+      <a class="crumb" href="../../index.html#apps">← 应用</a>
+      <div class="p-id" data-rise><img class="p-icon" src="../../assets/img/gulu-icon.png" alt="咕噜账本图标" width="112" height="112"><div><span class="en">GULU LEDGER</span><h1>咕噜账本</h1></div></div>
+      <p class="p-tag" data-rise>住在灵动岛里的记账本</p>
+      <p class="p-sum" data-rise>一只爱吃硬币的小圆猫，陪你每天记一笔。每记一笔，咕噜就吃一条小鱼干。</p>
+      <div class="p-meta" data-rise><span class="pill s-live">已上线</span><span>记账</span><span>iPhone</span></div>
+      <div class="p-links" data-rise id="get"><a class="pbtn big" href="https://apps.apple.com/app/id6823441846" target="_blank" rel="noopener"><img src="../../assets/img/platforms/appstore.svg" alt="" width="24" height="24"><span>App Store 下载</span><i aria-hidden="true">↗</i></a></div>
     </div>
-    <div class="visual reveal zoom" style="--d:.15s" data-tilt>
-      <span class="coin bob" data-depth="30" style="left:10%;top:18%">¥</span>
-      <span class="coin bob" data-depth="-26" style="right:12%;top:30%;--bd:-2s">¥</span>
-      <div class="bob" data-depth="12"><div class="phone " style="--w:300px"><img class="swap on" data-pick-img="pink" src="../../assets/img/gulu/home-pink.webp" alt="咕噜账本首页" loading="lazy"><img class="swap" data-pick-img="mint" src="../../assets/img/gulu/home-mint.webp" alt="" loading="lazy"><img class="swap" data-pick-img="butter" src="../../assets/img/gulu/home-butter.webp" alt="" loading="lazy"><img class="swap" data-pick-img="sky" src="../../assets/img/gulu/home-sky.webp" alt="" loading="lazy"></div></div>
-    </div>
+    <div class="p-visual" data-rise><div class="phone"><img src="../../assets/img/gulu/home-pink.webp" alt="明细首页"></div></div>
   </div>
 </section>
 
-<section class="section"><div class="wrap">
-  <div class="sec-head reveal"><div><div class="eyebrow">3 Steps</div><h2>三步记一笔</h2></div><p>记账最难的是坚持，所以我们把它做得足够快、足够好玩。</p></div>
-  <div class="split">
-    <div class="visual reveal zoom"><div class="phone " style="--w:300px"><img class="swap on" data-pick-img="a" src="../../assets/img/gulu/add.webp" alt="记一笔界面" loading="lazy"></div></div>
-    <div class="split-text">
-      <div class="steps3" style="grid-template-columns:1fr">
-        <div class="step reveal"><span class="n">1</span><h3>选分类</h3><p>餐饮、奶茶、零食、交通、购物……每个分类都有一枚手绘小图标，点一下就选好。</p></div>
-        <div class="step reveal" style="--d:.08s"><span class="n">2</span><h3>按金额</h3><p>大大的数字键盘，支持 12+8 这样的加减。点“微信”还能切换支付账户。</p></div>
-        <div class="step reveal" style="--d:.16s"><span class="n">3</span><h3>点完成</h3><p>硬币从屏幕上跳出来，咕噜一口吃掉，再跟你打个招呼。今天的账就记好啦。</p></div>
-      </div>
-    </div>
-  </div>
-</div></section>
 
-<section class="section" style="background:var(--bg-2)"><div class="wrap">
-  <div class="sec-head reveal">
-    <div><div class="eyebrow">Screens</div><h2>每一页都可爱</h2></div>
-    <div class="gal-nav" data-gallery="gal"><button type="button" data-dir="-1" aria-label="上一张">←</button><button type="button" data-dir="1" aria-label="下一张">→</button></div>
-  </div>
-  <div class="gallery" id="gal"><figure><div class="phone "><img class="swap on" data-pick-img="a" src="../../assets/img/gulu/home-pink.webp" alt="明细首页" loading="lazy"></div><figcaption>明细首页<small>本月支出、预算进度、这一周的每日柱状图，一眼看清。</small></figcaption></figure><figure><div class="phone "><img class="swap on" data-pick-img="a" src="../../assets/img/gulu/add.webp" alt="记一笔" loading="lazy"></div><figcaption>记一笔<small>选分类、按金额、点完成。键盘支持 12+8 这样的加减。</small></figcaption></figure><figure><div class="phone "><img class="swap on" data-pick-img="a" src="../../assets/img/gulu/stats.webp" alt="统计" loading="lazy"></div><figcaption>统计<small>按周、月、年看支出构成，还会和上个周期比一比。</small></figcaption></figure><figure><div class="phone "><img class="swap on" data-pick-img="a" src="../../assets/img/gulu/piggy.webp" alt="存钱罐" loading="lazy"></div><figcaption>存钱罐<small>给想要的东西定个小目标，每天存一点，进度看得见。</small></figcaption></figure><figure><div class="phone "><img class="swap on" data-pick-img="a" src="../../assets/img/gulu/me.webp" alt="我的" loading="lazy"></div><figcaption>我的<small>连续天数、记账天数、徽章和打卡日历都在这里。</small></figcaption></figure><figure><div class="phone "><img class="swap on" data-pick-img="a" src="../../assets/img/gulu/badge.webp" alt="徽章" loading="lazy"></div><figcaption>徽章<small>25 枚手绘徽章，解锁时咕噜会亲自给你颁奖。</small></figcaption></figure><figure><div class="phone "><img class="swap on" data-pick-img="a" src="../../assets/img/gulu/widgets.webp" alt="桌面小组件" loading="lazy"></div><figcaption>桌面小组件<small>今日支出和存钱罐进度，放在桌面随时看。</small></figcaption></figure><figure><div class="phone "><img class="swap on" data-pick-img="a" src="../../assets/img/gulu/lock.webp" alt="锁屏实时活动" loading="lazy"></div><figcaption>锁屏实时活动<small>锁屏和灵动岛显示今日支出，点一下就能记账。</small></figcaption></figure></div>
-</div></section>
 
-<section class="section"><div class="wrap">
-  <div class="split rev">
-    <div class="split-text reveal">
-      <div class="eyebrow">Dynamic Island</div>
-      <h2>咕噜住在你的灵动岛里</h2>
-      <p>平时它在岛里打盹，你一记账，它就跑出来吃硬币。</p>
-      <ul class="list">
-        <li><span class="n">🐾</span><div><b>猫爪帮忙</b><span>左滑删除一笔账单时，猫爪会从岛里伸出来把它叼走；撤销时再放回来。</span></div></li>
-        <li><span class="n">👀</span><div><b>偷偷看你</b><span>在首页发呆久了，咕噜会从岛里探出眼睛偷看你一眼。</span></div></li>
-        <li><span class="n">🔒</span><div><b>锁屏实时活动</b><span>锁屏和灵动岛显示今日支出与本月还能花多少，长按就能直接记一笔。</span></div></li>
-        <li><span class="n">⏰</span><div><b>每晚提醒</b><span>每晚 21:30 提醒记账，今天记过就不打扰。</span></div></li>
-      </ul>
-    </div>
-    <div class="visual reveal zoom" style="flex-direction:column;gap:26px">
-      <div class="island" aria-hidden="true"><span class="eyes"><i></i><i></i></span>今日 ¥80</div>
-      <div class="phone " style="--w:280px"><img class="swap on" data-pick-img="a" src="../../assets/img/gulu/lock.webp" alt="锁屏实时活动" loading="lazy"></div>
-    </div>
-  </div>
-</div></section>
-
-<section class="section" style="padding-top:0">
-  <div class="wrap"><div class="sec-head reveal"><div><div class="eyebrow">Badges</div><h2>25 枚徽章，等你来收集</h2></div><p>坚持记账、守住预算、存够目标，还有几枚藏起来的秘密徽章。把鼠标放上去，徽章会翻个面。</p></div></div>
-  <div class="badges reveal"><div class="track"><div class="badge"><img src="../../assets/img/gulu/badge-sprout.webp" alt=""><b>初次见面</b><span>记下第一笔账</span></div><div class="badge"><img src="../../assets/img/gulu/badge-streak7.webp" alt=""><b>坚持一周</b><span>连续记账 7 天</span></div><div class="badge"><img src="../../assets/img/gulu/badge-moon.webp" alt=""><b>月亮守夜人</b><span>连续记账 30 天</span></div><div class="badge"><img src="../../assets/img/gulu/badge-days100.webp" alt=""><b>百日陪伴</b><span>累计记账满 100 天</span></div><div class="badge"><img src="../../assets/img/gulu/badge-master.webp" alt=""><b>记账达人</b><span>累计记满 100 笔</span></div><div class="badge"><img src="../../assets/img/gulu/badge-early.webp" alt=""><b>早起鸟</b><span>早上 8 点前记一笔</span></div><div class="badge"><img src="../../assets/img/gulu/badge-owl.webp" alt=""><b>夜猫子</b><span>晚上 11 点后记一笔</span></div><div class="badge"><img src="../../assets/img/gulu/badge-guardian.webp" alt=""><b>预算守护者</b><span>上个月没有超出预算</span></div><div class="badge"><img src="../../assets/img/gulu/badge-nospend.webp" alt=""><b>零花日</b><span>本月有一天一分钱没花</span></div><div class="badge"><img src="../../assets/img/gulu/badge-coin.webp" alt=""><b>第一枚硬币</b><span>往存钱罐存一笔</span></div><div class="badge"><img src="../../assets/img/gulu/badge-sprout.webp" alt=""><b>初次见面</b><span>记下第一笔账</span></div><div class="badge"><img src="../../assets/img/gulu/badge-streak7.webp" alt=""><b>坚持一周</b><span>连续记账 7 天</span></div><div class="badge"><img src="../../assets/img/gulu/badge-moon.webp" alt=""><b>月亮守夜人</b><span>连续记账 30 天</span></div><div class="badge"><img src="../../assets/img/gulu/badge-days100.webp" alt=""><b>百日陪伴</b><span>累计记账满 100 天</span></div><div class="badge"><img src="../../assets/img/gulu/badge-master.webp" alt=""><b>记账达人</b><span>累计记满 100 笔</span></div><div class="badge"><img src="../../assets/img/gulu/badge-early.webp" alt=""><b>早起鸟</b><span>早上 8 点前记一笔</span></div><div class="badge"><img src="../../assets/img/gulu/badge-owl.webp" alt=""><b>夜猫子</b><span>晚上 11 点后记一笔</span></div><div class="badge"><img src="../../assets/img/gulu/badge-guardian.webp" alt=""><b>预算守护者</b><span>上个月没有超出预算</span></div><div class="badge"><img src="../../assets/img/gulu/badge-nospend.webp" alt=""><b>零花日</b><span>本月有一天一分钱没花</span></div><div class="badge"><img src="../../assets/img/gulu/badge-coin.webp" alt=""><b>第一枚硬币</b><span>往存钱罐存一笔</span></div></div><div class="track r"><div class="badge"><img src="../../assets/img/gulu/badge-dream.webp" alt=""><b>梦想成真</b><span>存够一个小目标</span></div><div class="badge"><img src="../../assets/img/gulu/badge-saver1k.webp" alt=""><b>小金库</b><span>存钱罐累计存下 ¥1000</span></div><div class="badge"><img src="../../assets/img/gulu/badge-tea.webp" alt=""><b>奶茶星人</b><span>一共记下 20 杯奶茶</span></div><div class="badge"><img src="../../assets/img/gulu/badge-foodie.webp" alt=""><b>干饭猫</b><span>记下 50 笔餐饮</span></div><div class="badge"><img src="../../assets/img/gulu/badge-petlover.webp" alt=""><b>铲屎官</b><span>记下 10 笔宠物开销</span></div><div class="badge"><img src="../../assets/img/gulu/badge-traveler.webp" alt=""><b>小旅行家</b><span>记下第一笔旅行</span></div><div class="badge"><img src="../../assets/img/gulu/badge-payday.webp" alt=""><b>发工资啦</b><span>记下一笔工资收入</span></div><div class="badge"><img src="../../assets/img/gulu/badge-hongbao.webp" alt=""><b>红包雨</b><span>收到 3 个红包</span></div><div class="badge"><img src="../../assets/img/gulu/badge-poke.webp" alt=""><b>戳戳乐</b><span>戳咕噜 10 次</span></div><div class="badge"><img src="../../assets/img/gulu/badge-family.webp" alt=""><b>咕噜的家人</b><span>把咕噜领养回家</span></div><div class="badge"><img src="../../assets/img/gulu/badge-dream.webp" alt=""><b>梦想成真</b><span>存够一个小目标</span></div><div class="badge"><img src="../../assets/img/gulu/badge-saver1k.webp" alt=""><b>小金库</b><span>存钱罐累计存下 ¥1000</span></div><div class="badge"><img src="../../assets/img/gulu/badge-tea.webp" alt=""><b>奶茶星人</b><span>一共记下 20 杯奶茶</span></div><div class="badge"><img src="../../assets/img/gulu/badge-foodie.webp" alt=""><b>干饭猫</b><span>记下 50 笔餐饮</span></div><div class="badge"><img src="../../assets/img/gulu/badge-petlover.webp" alt=""><b>铲屎官</b><span>记下 10 笔宠物开销</span></div><div class="badge"><img src="../../assets/img/gulu/badge-traveler.webp" alt=""><b>小旅行家</b><span>记下第一笔旅行</span></div><div class="badge"><img src="../../assets/img/gulu/badge-payday.webp" alt=""><b>发工资啦</b><span>记下一笔工资收入</span></div><div class="badge"><img src="../../assets/img/gulu/badge-hongbao.webp" alt=""><b>红包雨</b><span>收到 3 个红包</span></div><div class="badge"><img src="../../assets/img/gulu/badge-poke.webp" alt=""><b>戳戳乐</b><span>戳咕噜 10 次</span></div><div class="badge"><img src="../../assets/img/gulu/badge-family.webp" alt=""><b>咕噜的家人</b><span>把咕噜领养回家</span></div></div></div>
+<section class="sec"><div class="wrap">
+  <header class="sec-head reveal"><span class="kick">SCREENS</span><h2>看看画面</h2><div class="gal-nav"><button type="button" data-gal="-1" aria-label="上一张">←</button><button type="button" data-gal="1" aria-label="下一张">→</button></div></header>
+</div>
+<div class="gallery" data-gallery><figure class="shot portrait" data-shot="0"><button type="button" class="shot-img" aria-label="放大看：明细首页"><img src="../../assets/img/gulu/home-pink.webp" alt="明细首页" loading="lazy"></button><figcaption><b>明细首页</b><small>本月支出、预算进度、这一周的每日柱状图，一眼看清。</small></figcaption></figure><figure class="shot portrait" data-shot="1"><button type="button" class="shot-img" aria-label="放大看：记一笔"><img src="../../assets/img/gulu/add.webp" alt="记一笔" loading="lazy"></button><figcaption><b>记一笔</b><small>选分类、按金额、点完成。键盘支持 12+8 这样的加减。</small></figcaption></figure><figure class="shot portrait" data-shot="2"><button type="button" class="shot-img" aria-label="放大看：统计"><img src="../../assets/img/gulu/stats.webp" alt="统计" loading="lazy"></button><figcaption><b>统计</b><small>按周、月、年看支出构成，还会和上个周期比一比。</small></figcaption></figure><figure class="shot portrait" data-shot="3"><button type="button" class="shot-img" aria-label="放大看：存钱罐"><img src="../../assets/img/gulu/piggy.webp" alt="存钱罐" loading="lazy"></button><figcaption><b>存钱罐</b><small>给想要的东西定个小目标，每天存一点，进度看得见。</small></figcaption></figure><figure class="shot portrait" data-shot="4"><button type="button" class="shot-img" aria-label="放大看：我的"><img src="../../assets/img/gulu/me.webp" alt="我的" loading="lazy"></button><figcaption><b>我的</b><small>连续天数、记账天数、徽章和打卡日历都在这里。</small></figcaption></figure><figure class="shot portrait" data-shot="5"><button type="button" class="shot-img" aria-label="放大看：徽章"><img src="../../assets/img/gulu/badge.webp" alt="徽章" loading="lazy"></button><figcaption><b>徽章</b><small>25 枚手绘徽章，解锁时咕噜会亲自给你颁奖。</small></figcaption></figure><figure class="shot portrait" data-shot="6"><button type="button" class="shot-img" aria-label="放大看：桌面小组件"><img src="../../assets/img/gulu/widgets.webp" alt="桌面小组件" loading="lazy"></button><figcaption><b>桌面小组件</b><small>今日支出和存钱罐进度，放在桌面随时看。</small></figcaption></figure><figure class="shot portrait" data-shot="7"><button type="button" class="shot-img" aria-label="放大看：锁屏实时活动"><img src="../../assets/img/gulu/lock.webp" alt="锁屏实时活动" loading="lazy"></button><figcaption><b>锁屏实时活动</b><small>锁屏和灵动岛显示今日支出，点一下就能记账。</small></figcaption></figure></div>
 </section>
 
-<section class="section"><div class="wrap">
-  <div class="sec-head reveal"><div><div class="eyebrow">Features</div><h2>该有的，一样不少</h2></div></div>
-  <div class="features"><div class="feature reveal" style="--d:0.00s"><div class="ico" aria-hidden="true">📊</div><h3>预算与统计</h3><p>设定月预算和分类预算，花到多少一目了然；统计页按周、月、年对比。</p></div><div class="feature reveal" style="--d:0.06s"><div class="ico" aria-hidden="true">🐷</div><h3>存钱罐</h3><p>同时攒好几个小目标，算好每天该存多少，存满还能解锁徽章。</p></div><div class="feature reveal" style="--d:0.12s"><div class="ico" aria-hidden="true">🔁</div><h3>周期账单</h3><p>房租、会员、话费这类每月固定的账单，设置一次，到日子自动记上。</p></div><div class="feature reveal" style="--d:0.18s"><div class="ico" aria-hidden="true">🔍</div><h3>搜索账单</h3><p>按备注、分类、金额搜索，那笔钱花在哪儿很快就能找到。</p></div><div class="feature reveal" style="--d:0.24s"><div class="ico" aria-hidden="true">🎨</div><h3>4 款皮肤与深色模式</h3><p>草莓牛奶、薄荷苏打、黄油饼干、晴天蓝，还能换 App 图标。</p></div><div class="feature reveal" style="--d:0.30s"><div class="ico" aria-hidden="true">📤</div><h3>导出 CSV</h3><p>随时把全部账单导出成 CSV，Excel 和 Numbers 都能打开。</p></div></div>
+<section class="sec"><div class="wrap">
+  <header class="sec-head reveal"><span class="kick">HOW TO</span><h2>三步记一笔</h2></header>
+  <ol class="steps"><li class="reveal" style="--d:0s"><span class="n">01</span><h3>选分类</h3><p>餐饮、奶茶、零食、交通、购物……每个分类都有一枚手绘小图标，点一下就选好。</p></li><li class="reveal" style="--d:0.06s"><span class="n">02</span><h3>按金额</h3><p>大大的数字键盘，支持 12+8 这样的加减。点“微信”还能切换支付账户。</p></li><li class="reveal" style="--d:0.12s"><span class="n">03</span><h3>点完成</h3><p>硬币从屏幕上跳出来，咕噜一口吃掉，再跟你打个招呼。今天的账就记好了。</p></li></ol>
 </div></section>
 
-<section class="section" style="padding-top:0"><div class="wrap">
-  <div class="sec-head reveal"><div><div class="eyebrow">Pricing</div><h2>先玩，再领养</h2></div><p>不订阅，不打扰。喜欢咕噜，就把它领养回家。</p></div>
-  <div class="price">
-    <div class="card reveal"><span class="em">🐟</span><h3>免费试用</h3><p>新用户先送 10 条小鱼干，每记一笔吃一条。吃完之前，所有功能随便用。</p></div>
-    <div class="card hot reveal" style="--d:.08s"><span class="em">💝</span><h3>领养咕噜</h3><p>一次付费，永久解锁全部功能。不是订阅，不会自动续费，价格以 App Store 显示为准。</p></div>
-    <div class="card reveal" style="--d:.16s"><span class="em">👨‍👩‍👧</span><h3>家人共享</h3><p>支持 Apple 家人共享。换了手机，在「我的」里点「恢复购买」就能找回。</p></div>
-  </div>
+<section class="sec"><div class="wrap">
+  <header class="sec-head reveal"><span class="kick">FEATURES</span><h2>该有的，一样不少</h2></header>
+  <div class="feats"><div class="feat reveal" style="--d:0s"><span class="n">01</span><h3>预算与统计</h3><p>设定月预算和分类预算，花到多少一目了然；统计页按周、月、年对比。</p></div><div class="feat reveal" style="--d:0.06s"><span class="n">02</span><h3>存钱罐</h3><p>同时攒好几个小目标，算好每天该存多少，存满还能解锁徽章。</p></div><div class="feat reveal" style="--d:0.12s"><span class="n">03</span><h3>周期账单</h3><p>房租、会员、话费这类每月固定的账单，设置一次，到日子自动记上。</p></div><div class="feat reveal" style="--d:0s"><span class="n">04</span><h3>搜索账单</h3><p>按备注、分类、金额搜索，那笔钱花在哪儿很快就能找到。</p></div><div class="feat reveal" style="--d:0.06s"><span class="n">05</span><h3>4 款皮肤与深色模式</h3><p>草莓牛奶、薄荷苏打、黄油饼干、晴天蓝，还能换 App 图标。</p></div><div class="feat reveal" style="--d:0.12s"><span class="n">06</span><h3>导出 CSV</h3><p>随时把全部账单导出成 CSV，Excel 和 Numbers 都能打开。</p></div></div>
 </div></section>
 
-<section class="section" style="padding-top:0"><div class="wrap">
-  <div class="sec-head reveal"><div><div class="eyebrow">FAQ</div><h2>常见问题</h2></div></div>
-  <div class="faq"><details class="reveal"><summary>我的账单会上传到云端吗？</summary><p>不会。所有账单、预算和目标都只保存在你的 iPhone 本地，我们没有服务器，也看不到你的数据。</p></details><details class="reveal"><summary>换手机了，账单怎么办？</summary><p>因为数据不上云，换手机前请先在「我的」里用「导出账单」导出 CSV 备份。领养记录可以在新手机上点「恢复购买」找回。</p></details><details class="reveal"><summary>小鱼干吃完了会怎样？</summary><p>小鱼干吃完后，之前记的账都还在，可以继续查看。领养咕噜后即可永久无限制地使用全部功能。</p></details><details class="reveal"><summary>“支付账户”会连接我的微信或支付宝吗？</summary><p>不会。支付账户只是你手动选的一个标签，方便区分钱从哪里花出去，咕噜账本不会连接或读取任何真实账户。</p></details><details class="reveal"><summary>支持哪些语言？</summary><p>简体中文、繁体中文、英语、日语、韩语、法语、德语、西班牙语、葡萄牙语（巴西）和俄语。</p></details></div>
+
+
+<section class="sec"><div class="wrap info">
+  <div class="facts reveal"><h2>基本信息</h2><dl><div><dt>类型</dt><dd>记账</dd></div><div><dt>平台</dt><dd>iPhone</dd></div><div><dt>价格</dt><dd>免费下载，一次付费永久解锁</dd></div><div><dt>语言</dt><dd>10 种语言</dd></div><div><dt>联网</dt><dd>不联网</dd></div><div><dt>账号</dt><dd>不需要</dd></div></dl></div>
+  <div class="faq reveal"><h2>常见问题</h2><details><summary>我的账单会上传到云端吗？</summary><p>不会。所有账单、预算和目标都只保存在你的 iPhone 本地，我们没有服务器，也看不到你的数据。</p></details><details><summary>换手机了，账单怎么办？</summary><p>因为数据不上云，换手机前请先在「我的」里用「导出账单」导出 CSV 备份。领养记录可以在新手机上点「恢复购买」找回。</p></details><details><summary>小鱼干吃完了会怎样？</summary><p>小鱼干吃完后，之前记的账都还在，可以继续查看。领养咕噜后即可永久无限制地使用全部功能。</p></details><details><summary>“支付账户”会连接我的微信或支付宝吗？</summary><p>不会。支付账户只是你手动选的一个标签，方便区分钱从哪里花出去，咕噜账本不会连接或读取任何真实账户。</p></details><details><summary>支持哪些语言？</summary><p>简体中文、繁体中文、英语、日语、韩语、法语、德语、西班牙语、葡萄牙语（巴西）和俄语。</p></details></div>
 </div></section>
 
-<section class="section" id="support"><div class="wrap">
+<section class="sec" id="support"><div class="wrap">
   <div class="promise reveal">
-    <div class="lock" aria-hidden="true">🔒</div>
-    <div><h2>账本只在你的手机里</h2><p>咕噜账本不联网、不注册账号、没有广告和统计。购买由 Apple 处理，我们拿不到你的任何支付信息。</p></div>
-    <div class="btns"><a class="btn primary" href="privacy.html">隐私政策 <span class="arr">→</span></a><a class="btn" href="terms.html">用户协议 <span class="arr">→</span></a></div>
+    <div><span class="kick">PRIVACY &amp; SUPPORT</span><h2>账本只在你的手机里</h2><p>咕噜账本不联网、不注册账号、没有广告和统计。购买由 Apple 处理，我们拿不到你的任何支付信息。</p><p class="sup">使用中遇到问题或有建议？发邮件到 <a href="mailto:liaotao.studio@gmail.com">liaotao.studio@gmail.com</a>，我们会尽快回复。</p></div>
+    <div class="promise-btns"><a class="lbtn" href="privacy.html">隐私政策 →</a><a class="lbtn" href="terms.html">用户协议 →</a><a class="lbtn" href="mailto:liaotao.studio@gmail.com">发邮件 →</a></div>
   </div>
-  <p class="support reveal">使用中遇到问题或有建议？发邮件到 <a href="mailto:liaotao.studio@gmail.com">liaotao.studio@gmail.com</a>，我们会尽快回复。</p>
+</div></section>
+
+<section class="sec more"><div class="wrap">
+  <header class="sec-head reveal"><span class="kick">MORE APPS</span><h2>更多应用</h2></header>
+  <div class="minis"><a class="mini reveal" href="../../apps/suibianzou/" style="--accent:#B7E742" data-look><img src="../../assets/img/suibianzou/icon.png" alt="" loading="lazy"><span><b>随便走</b><small>抽个目的地去散步</small></span><span class="pill s-soon">即将上线</span></a><a class="mini reveal" href="../../apps/tangguang/" style="--accent:#FF7A93" data-look><img src="../../assets/img/tangguang-icon.svg" alt="" loading="lazy"><span><b>糖光</b><small>屏幕变成柔光灯</small></span><span class="pill s-soon">即将上线</span></a><a class="mini reveal" href="../../apps/keepone/" style="--accent:#FFB86B" data-look><img src="../../assets/img/keepone/icon.webp" alt="" loading="lazy"><span><b>记一忘三二</b><small>每天只记一件开心事</small></span><span class="pill s-live">已上线</span></a><a class="mini reveal" href="../../apps/pelican/" style="--accent:#F6C77C" data-look><img src="../../assets/img/pelican-icon.png" alt="" loading="lazy"><span><b>鹈鹕壁纸</b><small>会动的手绘桌面</small></span><span class="pill s-soon">即将上线</span></a><a class="mini reveal" href="../../apps/handheld/" style="--accent:#3FB59F" data-look><img src="../../assets/img/handheld-icon.png" alt="" loading="lazy"><span><b>双人掌机</b><small>口袋里的复古掌机</small></span><span class="pill s-live">已上线</span></a></div>
 </div></section>
 
 </main>
 <footer class="foot"><div class="wrap">
   <div class="foot-top">
-    <a class="brand" href="../../index.html"><img src="../../assets/img/logo.svg" alt="" width="36" height="36"><span>咕噜公社</span></a>
-    <a class="foot-mail" href="mailto:liaotao.studio@gmail.com">liaotao.studio@gmail.com</a>
+    <a class="brand" href="../../index.html"><canvas class="brand-dino" data-mascot="mini" aria-hidden="true"></canvas><span>咕噜公社</span></a>
+    <div class="foot-mail"><a href="mailto:liaotao.studio@gmail.com">liaotao.studio@gmail.com</a><button class="copy" type="button" data-copy="liaotao.studio@gmail.com">复制</button></div>
   </div>
-  <div class="foot-legal" aria-label="隐私政策与用户协议">
-    <div><span>齐射大轰炸</span><a href="../../games/salvo/privacy.html">隐私</a><a href="../../games/salvo/terms.html">协议</a></div>
-    <div><span>战争艺术</span><a href="../../games/artofwar/privacy.html">隐私</a><a href="../../games/artofwar/terms.html">协议</a></div>
-    <div><span>咕噜账本</span><a href="../../apps/gulu/privacy.html">隐私</a><a href="../../apps/gulu/terms.html">协议</a></div>
-    <div><span>糖光</span><a href="../../apps/tangguang/privacy.html">隐私</a><a href="../../apps/tangguang/terms.html">协议</a></div>
-    <div><span>记一忘三二</span><a href="../../apps/keepone/privacy.html">隐私</a><a href="../../apps/keepone/terms.html">协议</a></div>
-    <div><span>鹈鹕壁纸</span><a href="../../apps/pelican/privacy.html">隐私</a><a href="../../apps/pelican/terms.html">协议</a></div>
-    <div><span>随便走</span><a href="../../apps/suibianzou/privacy.html">隐私</a><a href="../../apps/suibianzou/terms.html">协议</a></div>
-    <div><span>双人掌机</span><a href="../../apps/handheld/privacy.html">隐私</a></div>
+  <div class="foot-cols">
+    <div><h4>游戏</h4><a href="../../games/salvo/">齐射大轰炸</a><a href="../../games/artofwar/">战争艺术</a><a href="../../apps/island/">冲吧岛主</a><a href="../../apps/kitten/">搜了个喵</a><a href="../../apps/harvest/">一起偷菜吧</a><a href="../../apps/trials81/">八十一难</a><a href="../../apps/chess/">中国象棋</a></div>
+    <div><h4>应用</h4><a href="../../apps/suibianzou/">随便走</a><a href="../../apps/gulu/">咕噜账本</a><a href="../../apps/tangguang/">糖光</a><a href="../../apps/keepone/">记一忘三二</a><a href="../../apps/pelican/">鹈鹕壁纸</a><a href="../../apps/handheld/">双人掌机</a></div>
+    <div class="foot-legal"><h4>隐私政策与用户协议</h4><p><span>齐射大轰炸</span><a href="../../games/salvo/privacy.html">隐私</a><a href="../../games/salvo/terms.html">协议</a></p><p><span>战争艺术</span><a href="../../games/artofwar/privacy.html">隐私</a><a href="../../games/artofwar/terms.html">协议</a></p><p><span>冲吧岛主</span><a href="../../apps/island/privacy.html">隐私</a></p><p><span>随便走</span><a href="../../apps/suibianzou/privacy.html">隐私</a><a href="../../apps/suibianzou/terms.html">协议</a></p><p><span>咕噜账本</span><a href="../../apps/gulu/privacy.html">隐私</a><a href="../../apps/gulu/terms.html">协议</a></p><p><span>糖光</span><a href="../../apps/tangguang/privacy.html">隐私</a><a href="../../apps/tangguang/terms.html">协议</a></p><p><span>记一忘三二</span><a href="../../apps/keepone/privacy.html">隐私</a><a href="../../apps/keepone/terms.html">协议</a></p><p><span>鹈鹕壁纸</span><a href="../../apps/pelican/privacy.html">隐私</a><a href="../../apps/pelican/terms.html">协议</a></p><p><span>双人掌机</span><a href="../../apps/handheld/privacy.html">隐私</a></p></div>
   </div>
-  <div class="copy"><span>© 2026 咕噜公社</span><a class="beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">湘ICP备2026048622号-1</a></div>
+  <div class="copyline"><span>© 2026 咕噜公社</span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">湘ICP备2026048622号-1</a></div>
 </div></footer>
+<div class="lightbox" hidden data-lightbox><button type="button" class="lb-close" aria-label="关闭">×</button><button type="button" class="lb-prev" aria-label="上一张">←</button><img alt=""><button type="button" class="lb-next" aria-label="下一张">→</button></div>
 </body>
 </html>
