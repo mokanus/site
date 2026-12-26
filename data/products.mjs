@@ -684,8 +684,15 @@ export const PRODUCTS = [
     status: 'live',
     accent: '#3FB59F',
     icon: 'assets/img/handheld-icon.png',
-    cover: 'assets/img/handheld-icon.png',
-    shots: [],
+    cover: 'assets/img/handheld/cover.webp',
+    shots: [
+      { src: 'assets/img/handheld/shot-1.webp', alt: '把童年，装进口袋', caption: '把童年，装进口袋', note: '一台随身带着的复古掌机。', orient: 'portrait' },
+      { src: 'assets/img/handheld/shot-2.webp', alt: '按下去，还是那个手感', caption: '按下去，还是那个手感', note: '回弹按键，轻轻一震。', orient: 'portrait' },
+      { src: 'assets/img/handheld/shot-3.webp', alt: '叫上小伙伴，一起玩', caption: '叫上小伙伴，一起玩', note: '碰一下、当手柄、iPad 当大屏。', orient: 'portrait' },
+      { src: 'assets/img/handheld/shot-4.webp', alt: '客厅大屏，全家玩', caption: '客厅大屏，全家玩', note: '手机变手柄，像当年围着电视机。', orient: 'portrait' },
+      { src: 'assets/img/handheld/shot-5.webp', alt: '进度不怕丢', caption: '进度不怕丢', note: '3 个存档位，自动存档，还能倒带。', orient: 'portrait' },
+      { src: 'assets/img/handheld/shot-6.webp', alt: '按键随你摆', caption: '按键随你摆', note: '左手、大按键，怎么顺手怎么来。', orient: 'portrait' }
+    ],
     links: [
       { platform: 'appstore', url: 'https://apps.apple.com/app/id6836303672', status: 'live', label: 'App Store 下载' },
       { platform: 'github', url: 'https://github.com/mokanus/gulu-nes-ios', status: 'live', label: 'GitHub 源代码', note: 'GPL-3.0 开源。' },
