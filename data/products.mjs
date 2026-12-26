@@ -16,13 +16,13 @@ export const PRODUCTS = [
     status: 'live',
     accent: '#5B8CFF',
     icon: 'assets/img/salvo/icon.png',
-    cover: 'assets/img/salvo/shot-1.webp',
+    cover: 'assets/img/salvo/cover-snow.webp',
     shots: [
-      { src: 'assets/img/salvo/shot-2.webp', alt: '齐射大轰炸首页', caption: '首页', note: '从这里进入下一关，签到、宝箱和画册都在手边。', orient: 'portrait' },
-      { src: 'assets/img/salvo/shot-3.webp', alt: '第 1 关甜心红苹果', caption: '第 1 关 · 甜心红苹果', note: '外层青色、里层红色，先发哪种颜色要想一想。', orient: 'portrait' },
-      { src: 'assets/img/salvo/shot-4.webp', alt: '第 2 关微笑向日葵', caption: '第 2 关 · 微笑向日葵', note: '每一关都是一幅新画，越往后层数越多。', orient: 'portrait' },
-      { src: 'assets/img/salvo/shot-5.webp', alt: '关卡完成', caption: '关卡完成', note: '过关后，这幅像素画会收进你的画册。', orient: 'portrait' },
-      { src: 'assets/img/salvo/shot-1.webp', alt: '齐射大轰炸主视觉', caption: '一关一幅像素画', note: '导弹齐射，整层崩开。', orient: 'landscape' },
+      { src: 'assets/img/salvo/v13-1.webp', alt: '点车出击 同色齐射', caption: '点车出击 同色齐射', note: '五个发射位，排好出车顺序。', orient: 'portrait' },
+      { src: 'assets/img/salvo/v13-2.webp', alt: '战机空投 天降轰炸', caption: '战机空投 天降轰炸', note: '点开轰炸箱，炸出一个大坑。', orient: 'portrait' },
+      { src: 'assets/img/salvo/v13-3.webp', alt: '无尽砖潮 越压越快', caption: '无尽砖潮 越压越快', note: '没有尽头的砖墙，看你能打掉多少块。', orient: 'portrait' },
+      { src: 'assets/img/salvo/v13-4.webp', alt: '连清越多 炸得越爽', caption: '连清越多 炸得越爽', note: '一辆接一辆清空，连击停不下来。', orient: 'portrait' },
+      { src: 'assets/img/salvo/v13-5.webp', alt: '1000 关像素画册', caption: '1000 关像素画册', note: '炸完一幅，收藏一幅。', orient: 'portrait' }
     ],
     links: [
       { platform: 'appstore', url: 'https://apps.apple.com/app/id6844928147', status: 'live', label: 'App Store 下载', note: 'iOS 版可离线游玩，含广告和 App 内购买。' },
