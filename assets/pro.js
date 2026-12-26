@@ -81,7 +81,8 @@
       if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
     });
     addEventListener('load', () => slides.forEach(s => { const i = s.querySelector('.art img'); if (i.loading === 'lazy') i.loading = 'eager'; }));
-    show(0);
+    // 有开场动画时，等镜头钻进 G 的圆洞再擦入第一张主视觉（intro.js）
+    if (window.guluIntro) window.guluIntro.reveal.then(() => show(0)); else show(0);
   }
 
   // ---------- 游戏卡：跟随鼠标倾斜 + 高光 ----------
